@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Environment Settings
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "target": "es2023",
+    "types": ["node"], // FIX: كان [] فمكنش بيشوف process وباقي Node
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": false, // FIX: بيعمل أخطاء كتير مع mongoose والـ optional fields، شغّله بعدين لو عايز
+
+    // Style Options
+    "noEmitOnError": true,
+
+    // Recommended Options
+    "strict": true,
+    // FIX: شيلت "jsx": "react-jsx" لأن ده مشروع backend
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src"] // FIX: عشان tsc يبني src بس
+}//tsconfig
